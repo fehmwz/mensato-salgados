@@ -71,5 +71,4 @@ Link do protótipo no Figma
 O protótipo visual do site institucional da Mensato Salgados foi desenvolvido utilizando o Figma.
 
 Acesse o projeto:
-Mensato Salgados — Site Institucional
 https://www.figma.com/design/vw5EhtRvImC4Gpo7NjOibC/Mensato-Salgados---Site-Institucional?node-id=1-4&t=iSkJ5M7qID4ZpXcX-1
